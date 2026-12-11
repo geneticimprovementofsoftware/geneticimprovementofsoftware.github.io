@@ -26,11 +26,10 @@ We as a community run a workshop and frequent [events]({{ "/events/gi" | relativ
 
 
 ## News
-* The [15th International Workshop on Genetic Improvement](events/icse2026) will take place at [ICSE 2026](https://conf.researchr.org/home/icse-2026) on April 12 2026 (Sun).
-* We would like to invite researchers to submit to the special issue on Genetic Improvement in the [Automated Software Engineering Journal](https://link.springer.com/collections/fihghiidjg)
-
+* Submissions to the special issue on Genetic Improvement in the [Automated Software Engineering Journal](https://link.springer.com/collections/fihghiidjg) are now closed. 
 
 ## Older News
+* The [15th International Workshop on Genetic Improvement](events/icse2026) took place at [ICSE 2026](https://conf.researchr.org/home/icse-2026) on April 12 2026 (Sun).
 * There was a [tutorial on Genetic Improvement](https://ppsn2026.disi.unitn.it/#tutorials) at PPSN 2026.
 * There was a [tutorial on Genetic Improvement](https://gecco-2026.sigevo.org/Tutorial?itemId=8220) at GECCO 2026.
 * The [14th International Workshop on Genetic Improvement](events/icse2026) took place at [ICSE 2026](https://conf.researchr.org/home/icse-2026). Dr. Wesley Klewerton Guez Assunção gave the keynote talk, and Dr. Aymeric Blot presented the latest version of the Magpie tool, available at [https://github.com/bloa/magpie](https://github.com/bloa/magpie).
