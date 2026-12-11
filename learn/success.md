@@ -11,6 +11,7 @@ active: learn
 
 Across the years works on genetic improvement have lead to many appearances in the _Humies_ competition, rewarding for techniques of genetic and evolutionary computation yielding results that are not merely academically interesting, but competitive with the work done by creative and inventive humans.
 
+- **2025, finalist**: Leandro Oliveria de Souza, Eduardo Santana de Almeida, Paulo Anselmo da Mota Silveira Neto, Earl T. Barr, and Justyna Petke, for _Software Product Line Engineering via Software Transplantation_
 - **2019, <span style="color:#AD8A56"><i class="fa-solid fa-award"></i> bronze award ($2000)</span>**: Michail Basios, Lingbo Li, Fan Wu, Leslie Kanthan, and Earl T. Barr, for _Darwinian Data Structure Selection_
 - **2018, finalist**: Shin Hwei Tan, Zhen Dong, Xiang Gao, and Abhik Roychoudhury, for _Repairing Crashes in Android Apps_
 - **2017**: Saemundur O. Haraldsson, John R. Woodward, and Alexander I.E. Brownlee, for _Fixing Bugs in Your Sleep: How Genetic Improvement Became an Overnight Success_
